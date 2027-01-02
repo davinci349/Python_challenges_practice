@@ -45,4 +45,4 @@ def calc_perfect_numbers_comprehension(n):
     return[i for i in range(1, n+1) if is_perfect_number(i)]
 
 
-print(calc_perfect_numbers_comprehension(30))  # Output: [6, 28, 496, 8128]
+print(calc_perfect_numbers_comprehension(30))  # Output: [6, 28]
