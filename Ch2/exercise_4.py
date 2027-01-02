@@ -22,14 +22,14 @@ def calc_primes_up_to(max_value):
         if check_prime(i):
             prime_list.append(i)
             eliminate_multiples(sieve, i)
-    return build_prime_list(sieve)
+    return build_primes_list(sieve)
 
 def eliminate_multiples(sieve, prime):
     for i in range(prime + prime, len(sieve), prime):
         sieve[i] = False
     
 
-def build_prime_list(sieve):
+def build_primes_list(sieve):
     primes_list =[]
     for i in range(2, len(sieve)):
         if sieve[i]:
