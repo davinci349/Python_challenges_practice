@@ -23,6 +23,7 @@ def calc_primes_up_to(max_value):
             eliminate_multiples(sieve, i)
     return build_primes_list(sieve)
 
+
 def eliminate_multiples(sieve, prime):
     for i in range(prime + prime, len(sieve), prime):
         sieve[i] = False
