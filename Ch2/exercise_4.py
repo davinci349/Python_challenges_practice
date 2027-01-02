@@ -6,7 +6,6 @@ def check_prime(n):
     return True
 
 def is_prime(n):
-
     return [i for i in range(2, n + 1) if check_prime(i)]
 
 
